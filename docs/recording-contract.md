@@ -1647,9 +1647,10 @@ failure that has no symptom until it has a bad one.
 
 So an upgrade is one-way. Schema 16 added `drive_upload_pending` and
 `drive_create_sent_at`, schema 17 only an index over the size of replay events,
-and schema 18 adds `drive_permission_expires_at`; once a build at 18 has opened
-a database, a build from before it refuses that database, and going back means
-restoring a copy taken before the upgrade.
+schema 18 adds `drive_permission_expires_at`, and schema 19 adds
+`reports.interview_id`; once a build at 19 has opened a database, a build from
+before it refuses that database, and going back means restoring a copy taken
+before the upgrade.
 
 ### `recordings`
 
